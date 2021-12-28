@@ -1,14 +1,14 @@
-Proyecto Awakelabs  Asesoria empresa de Servicios de Capacitacion y Supervision:
+### ### Proyecto Awakelabs  Asesoria empresa de Servicios de Capacitacion y Supervision:
 
-Desarrollado en Java MVC Spring DAO
+## ## Desarrollado en Java MVC Spring DAO
 
 -==============================================-
 
 
-Tema:
+# Tema:
 Construir aplicaciones web dinámicas utilizando el entorno de desarrollo Java.
 
-Objetivos del proyecto
+# Objetivos del proyecto
 - Utilización del Framework Spring Security
 - Desarrollo de aplicaciones web JAVA
 - Implementar una aplicación web con Spring MVC
@@ -16,7 +16,7 @@ Objetivos del proyecto
 - Manipulación de Datos con JPA y JdbcTemplate
 - Seguridad de Acceso con SPRING SECURITY
 
-CONTEXTO
+# CONTEXTO
 En la última década, han aumentado los índices de accidentabilidad, especialmente en las empresas del rubro industrial,
 minero y construcción. Las cifras son alarmantes, a pesar de las leyes y normativas que obligan a las empresas a tomar todas las medidas necesarias para proteger la vida 
 y salud de los trabajadores. Para dar cumplimiento a la normativa y mantener ambientes de trabajo seguros, muchas empresas se ven en la obligación de contratar 
@@ -29,13 +29,13 @@ se deben ejecutar en cada una de las empresas que son clientes de la compañía.
 para las empresas a un costo razonable, cumpliendo estrictamente todos los procesos necesarios para dar cumplimiento a la normativa vigente, 
 mejorando los ambientes de trabajo, la productividad, contribuyendo a un ahorro económico.
 
-PROBLEMA
+# PROBLEMA
 La empresa no posee un sistema de información que le permita administrar toda la cantidad de información que se genera, ni controlar las actividades 
 y el recurso humano. Existen problemas con la planificación de las visitas, generalmente los profesionales están en terreno por lo que no
 
 
 
-CLASES DESARROLLADAS.
+# CLASES DESARROLLADAS.
 
 
 - Usuarios de Tipo Cliente
@@ -46,6 +46,9 @@ CLASES DESARROLLADAS.
 - Registro de Pagos.
 - Registro de Asistentes.
 
+# IDE Utilizado
+SPRING TOOL SUITE V4
 
-MOTOR DE BASE DE DATOS.
+
+# MOTOR DE BASE DE DATOS.
 - MYSQL 5
